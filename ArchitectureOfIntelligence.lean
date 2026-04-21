@@ -1,0 +1,5 @@
+import ArchitectureOfIntelligence.Basic
+import ArchitectureOfIntelligence.Proposition1
+import ArchitectureOfIntelligence.Theorem2
+import ArchitectureOfIntelligence.Theorem1
+import ArchitectureOfIntelligence.AxiomCheck
